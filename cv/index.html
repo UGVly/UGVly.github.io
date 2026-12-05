@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JIANG Zhou | Curriculum Vitae</title>
+    <meta
+      name="description"
+      content="Curriculum vitae of Zhou Jiang, Ph.D. student in Computer Science at The Chinese University of Hong Kong, Shenzhen, working on generative models, preference alignment, distillation, and LLM post-training."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #ffffff;
+        --surface: #fafafa;
+        --text: #111111;
+        --muted: #52525b;
+        --subtle: #71717a;
+        --line: #e4e4e7;
+        --line-strong: #d4d4d8;
+        --rule-accent: #18181b;
+        --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+        --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        color: var(--text);
+        background: var(--bg);
+        font-family: var(--font-sans);
+        font-size: 15px;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        text-rendering: optimizeLegibility;
+      }
+
+      ::selection {
+        background: #111111;
+        color: #ffffff;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      a:focus-visible,
+      button:focus-visible {
+        outline: 2px solid var(--text);
+        outline-offset: 3px;
+        border-radius: 4px;
+      }
+
+      .shell {
+        width: min(860px, calc(100% - 48px));
+        margin: 0 auto;
+        padding: 28px 0 80px;
+      }
+
+      .topbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+        padding-bottom: 22px;
+        margin-bottom: 42px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .topbar a {
+        font-size: 0.88rem;
+        font-weight: 500;
+        color: var(--muted);
+        transition: color 180ms ease;
+      }
+
+      .topbar a:hover {
+        color: var(--text);
+      }
+
+      .topbar button {
+        border: 1px solid var(--line-strong);
+        border-radius: 6px;
+        padding: 8px 14px;
+        background: var(--bg);
+        color: var(--text);
+        font-family: inherit;
+        font-size: 0.84rem;
+        font-weight: 500;
+        cursor: pointer;
+        transition: background-color 180ms ease, border-color 180ms ease;
+      }
+
+      .topbar button:hover {
+        background: var(--surface);
+        border-color: var(--text);
+      }
+
+      .sheet {
+        background: var(--bg);
+      }
+
+      /* Header */
+      .header {
+        text-align: center;
+        padding-bottom: 28px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: var(--font-serif);
+        font-weight: 500;
+        color: var(--text);
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(2.2rem, 4.8vw, 2.95rem);
+        line-height: 1.08;
+        letter-spacing: 0.02em;
+      }
+
+      .contact-line {
+        margin: 12px 0 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 6px 12px;
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+
+      .contact-line .sep {
+        color: var(--line-strong);
+        user-select: none;
+      }
+
+      .contact-line a {
+        transition: color 180ms ease;
+      }
+
+      .contact-line a:hover {
+        color: var(--text);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      /* Sections */
+      .section {
+        margin-top: 36px;
+      }
+
+      .section h2 {
+        margin: 0 0 18px;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--text);
+        font-family: var(--font-sans);
+        font-size: 0.78rem;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--text);
+      }
+
+      .bio p {
+        margin: 0;
+        font-size: 0.94rem;
+        line-height: 1.74;
+        color: var(--muted);
+      }
+
+      .bio p + p {
+        margin-top: 12px;
+      }
+
+      /* Publication themes */
+      .pub-theme {
+        margin-top: 26px;
+      }
+
+      .pub-theme:first-of-type {
+        margin-top: 0;
+      }
+
+      .pub-theme-title {
+        margin: 0;
+        font-family: var(--font-serif);
+        font-size: 1.12rem;
+        font-weight: 600;
+        color: var(--text);
+      }
+
+      .pub-theme-subtitle {
+        margin: 3px 0 14px;
+        font-size: 0.87rem;
+        line-height: 1.55;
+        color: var(--subtle);
+      }
+
+      .pub-entries {
+        display: grid;
+        gap: 14px;
+      }
+
+      .pub-entry {
+        padding-left: 14px;
+        border-left: 1.5px solid var(--line-strong);
+        transition: border-color 180ms ease;
+      }
+
+      .pub-entry:hover {
+        border-left-color: var(--rule-accent);
+      }
+
+      .pub-title {
+        margin: 0;
+        font-family: var(--font-serif);
+        font-size: 1.04rem;
+        font-weight: 500;
+        line-height: 1.38;
+        color: var(--text);
+      }
+
+      .pub-meta-row {
+        margin-top: 3px;
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 16px;
+      }
+
+      .pub-authors {
+        margin: 0;
+        font-size: 0.88rem;
+        line-height: 1.55;
+        color: var(--muted);
+      }
+
+      .pub-authors .me {
+        font-weight: 600;
+        color: var(--text);
+      }
+
+      .pub-status {
+        flex-shrink: 0;
+        font-size: 0.84rem;
+        font-weight: 500;
+        color: var(--subtle);
+        white-space: nowrap;
+      }
+
+      .pub-status.accepted {
+        color: var(--text);
+        font-weight: 600;
+      }
+
+      .pub-links {
+        margin-top: 4px;
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+        font-size: 0.84rem;
+        color: var(--subtle);
+      }
+
+      .pub-links a {
+        color: var(--text);
+        font-weight: 500;
+        border-bottom: 1px solid var(--line-strong);
+        padding-bottom: 0.5px;
+        transition: border-color 180ms ease;
+      }
+
+      .pub-links a:hover {
+        border-bottom-color: var(--text);
+      }
+
+      .pub-links .sep {
+        color: var(--line-strong);
+        user-select: none;
+      }
+
+      /* Education & Experience Rows */
+      .row-list {
+        display: grid;
+        gap: 12px;
+      }
+
+      .cv-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 20px;
+      }
+
+      .cv-row-main {
+        font-size: 0.94rem;
+        line-height: 1.6;
+        color: var(--muted);
+      }
+
+      .cv-row-main strong {
+        color: var(--text);
+        font-weight: 600;
+      }
+
+      .cv-row-advisor {
+        color: var(--subtle);
+        font-size: 0.87rem;
+      }
+
+      .cv-row-advisor::before {
+        content: "|";
+        margin: 0 8px;
+        color: var(--line-strong);
+      }
+
+      .cv-row-date {
+        flex-shrink: 0;
+        font-size: 0.86rem;
+        font-weight: 500;
+        font-variant-numeric: tabular-nums;
+        color: var(--subtle);
+        white-space: nowrap;
+      }
+
+      .footer-note {
+        margin-top: 44px;
+        padding-top: 20px;
+        border-top: 1px solid var(--line);
+        color: var(--subtle);
+        font-size: 0.84rem;
+      }
+
+      @media (max-width: 720px) {
+        .shell {
+          width: min(100% - 32px, 860px);
+          padding: 20px 0 56px;
+        }
+
+        .topbar {
+          margin-bottom: 30px;
+        }
+
+        .pub-meta-row,
+        .cv-row {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 3px;
+        }
+
+        .cv-row-advisor {
+          display: block;
+          margin-top: 2px;
+        }
+
+        .cv-row-advisor::before {
+          display: none;
+        }
+
+        .cv-row-date,
+        .pub-status {
+          white-space: normal;
+        }
+      }
+
+      @media print {
+        body {
+          background: #ffffff;
+          font-size: 12.5px;
+          line-height: 1.48;
+        }
+
+        .shell {
+          width: 100%;
+          margin: 0;
+          padding: 0;
+        }
+
+        .topbar,
+        .footer-note {
+          display: none;
+        }
+
+        .header {
+          padding-bottom: 16px;
+        }
+
+        h1 {
+          font-size: 24px;
+        }
+
+        .section {
+          margin-top: 20px;
+        }
+
+        .section h2 {
+          margin-bottom: 10px;
+          padding-bottom: 4px;
+        }
+
+        .pub-theme {
+          margin-top: 14px;
+        }
+
+        .pub-theme-subtitle {
+          margin-bottom: 8px;
+        }
+
+        .pub-entries {
+          gap: 9px;
+        }
+
+        .row-list {
+          gap: 7px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="shell">
+      <div class="topbar">
+        <a href="../">&larr; Back to Home</a>
+        <button type="button" onclick="window.print()">Print / Save as PDF</button>
+      </div>
+
+      <main class="sheet">
+        <header class="header">
+          <h1>JIANG Zhou</h1>
+          <div class="contact-line">
+            <span>Shenzhen, China</span>
+            <span class="sep" aria-hidden="true">|</span>
+            <a href="mailto:jiangzhou130@hotmail.com">jiangzhou130@hotmail.com</a>
+            <span class="sep" aria-hidden="true">|</span>
+            <a href="tel:+8615062675639">+86 15062675639</a>
+            <span class="sep" aria-hidden="true">|</span>
+            <a href="https://ugvly.github.io/" target="_blank" rel="noreferrer">ugvly.github.io</a>
+          </div>
+        </header>
+
+        <section class="section bio">
+          <h2>Bio</h2>
+          <p>
+            I am a first-year Ph.D. student in Computer Science at The Chinese University of Hong Kong,
+            Shenzhen, advised by Zhen Liu and Yandong Wen. My work focuses on building faster,
+            preference-aligned, and capable AI systems through algorithm design, empirical analysis,
+            and interdisciplinary perspectives.
+          </p>
+          <p>
+            My research interests include image/video generative models&mdash;especially diffusion models
+            and their distilled few-/one-step variants&mdash;as well as multimodal learning, computer
+            vision, large language models, and representation learning. I am particularly interested in
+            developing general, principled, and stable post-training and distillation systems for
+            generative models.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>Publications</h2>
+
+          <div class="pub-theme">
+            <h3 class="pub-theme-title">Generative Models and Preference Alignment</h3>
+            <p class="pub-theme-subtitle">
+              Preference optimization, on-policy distillation, and inference-time control for diffusion
+              and few-/one-step models.
+            </p>
+            <div class="pub-entries">
+              <article class="pub-entry">
+                <h4 class="pub-title">Drifting Preference Optimization for One-Step Generative Models</h4>
+                <div class="pub-meta-row">
+                  <p class="pub-authors"><span class="me">Zhou Jiang</span>, Yandong Wen, Zhen Liu</p>
+                  <span class="pub-status accepted">NeurIPS 2026</span>
+                </div>
+                <div class="pub-links">
+                  <a href="https://arxiv.org/abs/2606.02521" target="_blank" rel="noreferrer">arXiv:2606.02521</a>
+                  <span class="sep" aria-hidden="true">|</span>
+                  <a href="https://ugvly.github.io/DrPO/" target="_blank" rel="noreferrer">Project Page</a>
+                </div>
+              </article>
+
+              <article class="pub-entry">
+                <h4 class="pub-title">Higher-Order On-Policy Distillation for Few-Step Text-to-Image Generation</h4>
+                <div class="pub-meta-row">
+                  <p class="pub-authors"><span class="me">Zhou Jiang</span>, Siyuan Xiao, Dongze Lian, Yandong Wen, Zhen Liu</p>
+                  <span class="pub-status">Under Review</span>
+                </div>
+              </article>
+
+              <article class="pub-entry">
+                <h4 class="pub-title">Rethinking Preference Alignment for Diffusion Models with Classifier-Free Guidance</h4>
+                <div class="pub-meta-row">
+                  <p class="pub-authors"><span class="me">Zhou Jiang</span>, Yandong Wen, Zhen Liu</p>
+                  <span class="pub-status">Under Review</span>
+                </div>
+                <div class="pub-links">
+                  <a href="https://arxiv.org/abs/2602.18799" target="_blank" rel="noreferrer">arXiv:2602.18799</a>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="pub-theme">
+            <h3 class="pub-theme-title">Post-training for Large Language Models</h3>
+            <p class="pub-theme-subtitle">
+              Exploring more efficient RL algorithms and their underlying mechanisms.
+            </p>
+            <div class="pub-entries">
+              <article class="pub-entry">
+                <h4 class="pub-title">Step Ahead, Distill Back: One-Step RL-Guided On-Policy Distillation</h4>
+                <div class="pub-meta-row">
+                  <p class="pub-authors"><span class="me">Zhou Jiang</span>, Ruotian Peng, Haoquan Zhang, Yandong Wen, Zhen Liu</p>
+                  <span class="pub-status">Under Review</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="pub-theme">
+            <h3 class="pub-theme-title">Learning for Black-Box Optimization</h3>
+            <p class="pub-theme-subtitle">
+              Offline reinforcement learning for dynamic algorithm configuration and meta black-box
+              optimization.
+            </p>
+            <div class="pub-entries">
+              <article class="pub-entry">
+                <h4 class="pub-title">Meta-Black-Box-Optimization through Offline Q-function Learning</h4>
+                <div class="pub-meta-row">
+                  <p class="pub-authors">Zeyuan Ma, Zhiguang Cao, <span class="me">Zhou Jiang</span>, Hongshu Guo, Yue-Jiao Gong</p>
+                  <span class="pub-status accepted">ICML 2025</span>
+                </div>
+                <div class="pub-links">
+                  <a href="https://arxiv.org/abs/2505.02010" target="_blank" rel="noreferrer">arXiv:2505.02010</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Education</h2>
+          <div class="row-list">
+            <div class="cv-row">
+              <div class="cv-row-main">
+                <strong>The Chinese University of Hong Kong, Shenzhen</strong>, Ph.D. Student
+                <span class="cv-row-advisor">Advisor: Zhen Liu</span>
+              </div>
+              <div class="cv-row-date">2026 &ndash; Present</div>
+            </div>
+            <div class="cv-row">
+              <div class="cv-row-main">
+                <strong>South China University of Technology</strong>, Computer Science and Technology + Finance
+              </div>
+              <div class="cv-row-date">2022 &ndash; 2026</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Experience</h2>
+          <div class="row-list">
+            <div class="cv-row">
+              <div class="cv-row-main">
+                <strong>Alibaba Group</strong>, Multimodal Algorithm Intern
+              </div>
+              <div class="cv-row-date">Oct 2026 &ndash; Present</div>
+            </div>
+            <div class="cv-row">
+              <div class="cv-row-main">
+                <strong>CUHKSZ</strong>, Research Assistant
+                <span class="cv-row-advisor">Advisors: Yandong Wen and Zhen Liu</span>
+              </div>
+              <div class="cv-row-date">Jul &ndash; Aug 2026</div>
+            </div>
+            <div class="cv-row">
+              <div class="cv-row-main">
+                <strong>Westlake University</strong>, Research Student
+                <span class="cv-row-advisor">Advisors: Yandong Wen and Zhen Liu</span>
+              </div>
+              <div class="cv-row-date">Apr 2025 &ndash; Jun 2026</div>
+            </div>
+            <div class="cv-row">
+              <div class="cv-row-main">
+                <strong>South China University of Technology</strong>
+                <span class="cv-row-advisor">Advisor: Yue-Jiao Gong</span>
+              </div>
+              <div class="cv-row-date">Jan &ndash; Dec 2024</div>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </body>
+</html>
