@@ -20,7 +20,7 @@
   <body>
     <div class="page-shell">
       <header class="site-header">
-        <a class="brand" href="#top" aria-label="Zhou Jiang Home">ZJ</a>
+        <a class="brand" href="#top" data-i18n="hero.name">Zhou Jiang</a>
         <div class="header-actions">
           <nav class="site-nav" aria-label="Primary navigation">
             <a href="#publications" data-i18n="nav.publications">Publications</a>
@@ -28,7 +28,6 @@
             <a href="#experience" data-i18n="nav.experience">Experience</a>
             <a href="#contact" data-i18n="nav.contact">Contact</a>
           </nav>
-          <span class="header-divider" aria-hidden="true"></span>
           <button class="lang-toggle" type="button" aria-label="Switch language">
             中文
           </button>
@@ -36,232 +35,193 @@
       </header>
 
       <main id="top">
-        <section class="hero">
-          <div class="hero-copy reveal">
-            <p class="eyebrow" data-i18n="hero.eyebrow">Ph.D. Student · CUHK-Shenzhen</p>
-            <h1 data-i18n="hero.name">Zhou Jiang</h1>
-            <p class="hero-text hero-lead" data-i18n="hero.p1">
-              First-year CS Ph.D. student at CUHK-Shenzhen, advised by Zhen Liu and Yandong Wen.
-              Multimodal Algorithm Intern at Alibaba Group.
-            </p>
-            <p class="hero-text" data-i18n="hero.p2">
-              Working on image/video generative models (diffusion and few-/one-step distillation),
-              preference alignment, and LLM post-training.
-            </p>
-            <div class="hero-actions">
-              <a class="button button-primary" href="#publications" data-i18n="hero.primaryCta">Publications</a>
-              <a class="button button-secondary" href="./cv/index.html" target="_blank" rel="noreferrer" data-i18n="hero.secondaryCta">CV</a>
-            </div>
+        <section class="intro">
+          <h1 data-i18n="hero.name">Zhou Jiang</h1>
+          <p class="intro-role" data-i18n="hero.role">
+            Ph.D. Student in Computer Science, CUHK-Shenzhen
+          </p>
+          <p class="intro-bio" data-i18n="hero.p1">
+            Advised by Zhen Liu and Yandong Wen. Currently a Multimodal Algorithm Intern at Alibaba
+            Group.
+          </p>
+          <p class="intro-bio" data-i18n="hero.p2">
+            My research focuses on image/video generative models (diffusion and few-/one-step
+            distillation), preference alignment, LLM post-training, and representation learning.
+          </p>
+          <div class="intro-links">
+            <a href="./cv/index.html" target="_blank" rel="noreferrer" data-i18n="hero.cv">CV</a>
+            <span class="sep" aria-hidden="true">/</span>
+            <a href="mailto:jiangzhou130@hotmail.com">jiangzhou130@hotmail.com</a>
+            <span class="sep" aria-hidden="true">/</span>
+            <a href="https://ugvly.github.io/DrPO/" target="_blank" rel="noreferrer" data-i18n="hero.drpo">DrPO</a>
           </div>
+        </section>
 
-          <aside class="hero-side reveal delay-1" aria-label="Research interests">
-            <p class="aside-title" data-i18n="focus.title">Interests</p>
-            <ul class="focus-list">
-              <li data-i18n="focus.item1">Diffusion &amp; few-/one-step models</li>
-              <li data-i18n="focus.item2">Preference alignment &amp; control</li>
-              <li data-i18n="focus.item3">Post-training for LLMs</li>
-              <li data-i18n="focus.item4">Multimodal &amp; representation learning</li>
+        <section id="publications" class="content-section">
+          <h2 class="section-title" data-i18n="publications.eyebrow">Publications</h2>
+
+          <div class="pub-group">
+            <h3 class="pub-group-title" data-i18n="publications.theme1">
+              Generative Models &amp; Preference Alignment
+            </h3>
+            <ul class="pub-list">
+              <li class="pub-item">
+                <div class="pub-head">
+                  <span class="pub-title">Drifting Preference Optimization for One-Step Generative Models</span>
+                  <span class="pub-venue pub-venue-accepted">NeurIPS 2026</span>
+                </div>
+                <p class="pub-authors"><strong class="author-me">Zhou Jiang</strong>, Yandong Wen, Zhen Liu</p>
+                <p class="pub-links">
+                  <a href="https://arxiv.org/abs/2606.02521" target="_blank" rel="noreferrer">arXiv</a>
+                  <span class="sep" aria-hidden="true">/</span>
+                  <a href="https://ugvly.github.io/DrPO/" target="_blank" rel="noreferrer" data-i18n="publications.projectPage">Project Page</a>
+                </p>
+              </li>
+
+              <li class="pub-item">
+                <div class="pub-head">
+                  <span class="pub-title">Higher-Order On-Policy Distillation for Few-Step Text-to-Image Generation</span>
+                  <span class="pub-venue" data-i18n="publications.underReview">Under Review</span>
+                </div>
+                <p class="pub-authors">
+                  <strong class="author-me">Zhou Jiang</strong>, Siyuan Xiao, Dongze Lian, Yandong Wen, Zhen Liu
+                </p>
+              </li>
+
+              <li class="pub-item">
+                <div class="pub-head">
+                  <span class="pub-title">Rethinking Preference Alignment for Diffusion Models with Classifier-Free Guidance</span>
+                  <span class="pub-venue" data-i18n="publications.underReview">Under Review</span>
+                </div>
+                <p class="pub-authors"><strong class="author-me">Zhou Jiang</strong>, Yandong Wen, Zhen Liu</p>
+                <p class="pub-links">
+                  <a href="https://arxiv.org/abs/2602.18799" target="_blank" rel="noreferrer">arXiv</a>
+                </p>
+              </li>
             </ul>
-          </aside>
+          </div>
+
+          <div class="pub-group">
+            <h3 class="pub-group-title" data-i18n="publications.theme2">Post-training for LLMs</h3>
+            <ul class="pub-list">
+              <li class="pub-item">
+                <div class="pub-head">
+                  <span class="pub-title">Step Ahead, Distill Back: One-Step RL-Guided On-Policy Distillation</span>
+                  <span class="pub-venue" data-i18n="publications.underReview">Under Review</span>
+                </div>
+                <p class="pub-authors">
+                  <strong class="author-me">Zhou Jiang</strong>, Ruotian Peng, Haoquan Zhang, Yandong Wen, Zhen Liu
+                </p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pub-group">
+            <h3 class="pub-group-title" data-i18n="publications.theme3">Black-Box Optimization</h3>
+            <ul class="pub-list">
+              <li class="pub-item">
+                <div class="pub-head">
+                  <span class="pub-title">Meta-Black-Box-Optimization through Offline Q-function Learning</span>
+                  <span class="pub-venue pub-venue-accepted">ICML 2025</span>
+                </div>
+                <p class="pub-authors">
+                  Zeyuan Ma, Zhiguang Cao, <strong class="author-me">Zhou Jiang</strong>, Hongshu Guo, Yue-Jiao Gong
+                </p>
+                <p class="pub-links">
+                  <a href="https://arxiv.org/abs/2505.02010" target="_blank" rel="noreferrer">arXiv</a>
+                </p>
+              </li>
+            </ul>
+          </div>
         </section>
 
-        <section id="publications" class="content-section reveal">
-          <div class="section-label">
-            <p class="eyebrow" data-i18n="publications.eyebrow">Publications</p>
-          </div>
-          <div class="section-body">
-            <div class="pub-groups">
-              <div class="pub-group">
-                <h2 class="pub-group-title" data-i18n="publications.theme1">
-                  Generative Models &amp; Preference Alignment
-                </h2>
-                <div class="publication-list">
-                  <article class="publication-item publication-featured">
-                    <div class="pub-head">
-                      <h3>Drifting Preference Optimization for One-Step Generative Models</h3>
-                      <span class="pub-venue pub-venue-accepted">NeurIPS 2026</span>
-                    </div>
-                    <p class="pub-authors"><strong class="author-me">Zhou Jiang</strong>, Yandong Wen, Zhen Liu</p>
-                    <div class="link-row">
-                      <a href="https://arxiv.org/abs/2606.02521" target="_blank" rel="noreferrer">
-                        <span>arXiv</span>
-                        <span class="link-arrow" aria-hidden="true">↗</span>
-                      </a>
-                      <a href="https://ugvly.github.io/DrPO/" target="_blank" rel="noreferrer">
-                        <span data-i18n="publications.projectPage">Project Page</span>
-                        <span class="link-arrow" aria-hidden="true">↗</span>
-                      </a>
-                    </div>
-                  </article>
-
-                  <article class="publication-item">
-                    <div class="pub-head">
-                      <h3>Higher-Order On-Policy Distillation for Few-Step Text-to-Image Generation</h3>
-                      <span class="pub-venue" data-i18n="publications.underReview">Under Review</span>
-                    </div>
-                    <p class="pub-authors">
-                      <strong class="author-me">Zhou Jiang</strong>, Siyuan Xiao, Dongze Lian, Yandong Wen, Zhen Liu
-                    </p>
-                  </article>
-
-                  <article class="publication-item">
-                    <div class="pub-head">
-                      <h3>Rethinking Preference Alignment for Diffusion Models with Classifier-Free Guidance</h3>
-                      <span class="pub-venue" data-i18n="publications.underReview">Under Review</span>
-                    </div>
-                    <p class="pub-authors"><strong class="author-me">Zhou Jiang</strong>, Yandong Wen, Zhen Liu</p>
-                    <div class="link-row">
-                      <a href="https://arxiv.org/abs/2602.18799" target="_blank" rel="noreferrer">
-                        <span>arXiv</span>
-                        <span class="link-arrow" aria-hidden="true">↗</span>
-                      </a>
-                    </div>
-                  </article>
-                </div>
+        <section id="education" class="content-section">
+          <h2 class="section-title" data-i18n="education.eyebrow">Education</h2>
+          <div class="entry-list">
+            <div class="entry-row">
+              <span class="entry-date" data-i18n="education.item1.time">2026 &ndash; Present</span>
+              <div class="entry-detail">
+                <strong data-i18n="education.item1.title">CUHK-Shenzhen</strong>
+                <p data-i18n="education.item1.meta">Ph.D. in Computer Science · Advisor: Zhen Liu</p>
               </div>
-
-              <div class="pub-group">
-                <h2 class="pub-group-title" data-i18n="publications.theme2">Post-training for LLMs</h2>
-                <div class="publication-list">
-                  <article class="publication-item">
-                    <div class="pub-head">
-                      <h3>Step Ahead, Distill Back: One-Step RL-Guided On-Policy Distillation</h3>
-                      <span class="pub-venue" data-i18n="publications.underReview">Under Review</span>
-                    </div>
-                    <p class="pub-authors">
-                      <strong class="author-me">Zhou Jiang</strong>, Ruotian Peng, Haoquan Zhang, Yandong Wen, Zhen Liu
-                    </p>
-                  </article>
-                </div>
-              </div>
-
-              <div class="pub-group">
-                <h2 class="pub-group-title" data-i18n="publications.theme3">Black-Box Optimization</h2>
-                <div class="publication-list">
-                  <article class="publication-item">
-                    <div class="pub-head">
-                      <h3>Meta-Black-Box-Optimization through Offline Q-function Learning</h3>
-                      <span class="pub-venue pub-venue-accepted">ICML 2025</span>
-                    </div>
-                    <p class="pub-authors">
-                      Zeyuan Ma, Zhiguang Cao, <strong class="author-me">Zhou Jiang</strong>, Hongshu Guo, Yue-Jiao Gong
-                    </p>
-                    <div class="link-row">
-                      <a href="https://arxiv.org/abs/2505.02010" target="_blank" rel="noreferrer">
-                        <span>arXiv</span>
-                        <span class="link-arrow" aria-hidden="true">↗</span>
-                      </a>
-                    </div>
-                  </article>
-                </div>
+            </div>
+            <div class="entry-row">
+              <span class="entry-date">2022 &ndash; 2026</span>
+              <div class="entry-detail">
+                <strong data-i18n="education.item2.title">South China University of Technology</strong>
+                <p data-i18n="education.item2.meta">B.Eng. in CS &amp; Technology + Finance</p>
               </div>
             </div>
           </div>
         </section>
 
-        <section id="education" class="content-section reveal">
-          <div class="section-label">
-            <p class="eyebrow" data-i18n="education.eyebrow">Education</p>
-          </div>
-          <div class="section-body">
-            <div class="timeline">
-              <article class="timeline-entry">
-                <span class="timeline-date" data-i18n="education.item1.time">2026 &ndash; Present</span>
-                <div class="timeline-content">
-                  <h3 data-i18n="education.item1.title">CUHK-Shenzhen</h3>
-                  <p data-i18n="education.item1.meta">Ph.D. in Computer Science · Advisor: Zhen Liu</p>
-                </div>
-              </article>
-              <article class="timeline-entry">
-                <span class="timeline-date">2022 &ndash; 2026</span>
-                <div class="timeline-content">
-                  <h3 data-i18n="education.item2.title">South China University of Technology</h3>
-                  <p data-i18n="education.item2.meta">B.Eng. in CS &amp; Technology + Finance</p>
-                </div>
-              </article>
+        <section id="experience" class="content-section">
+          <h2 class="section-title" data-i18n="experience.eyebrow">Experience</h2>
+          <div class="entry-list">
+            <div class="entry-row">
+              <span class="entry-date" data-i18n="experience.item1.time">Oct 2026 &ndash; Present</span>
+              <div class="entry-detail">
+                <strong data-i18n="experience.item1.title">Alibaba Group</strong>
+                <p data-i18n="experience.item1.meta">Multimodal Algorithm Intern</p>
+              </div>
+            </div>
+            <div class="entry-row">
+              <span class="entry-date" data-i18n="experience.item2.time">Jul &ndash; Aug 2026</span>
+              <div class="entry-detail">
+                <strong data-i18n="experience.item2.title">CUHK-Shenzhen</strong>
+                <p data-i18n="experience.item2.meta">Research Assistant · Yandong Wen, Zhen Liu</p>
+              </div>
+            </div>
+            <div class="entry-row">
+              <span class="entry-date" data-i18n="experience.item3.time">Apr 2025 &ndash; Jun 2026</span>
+              <div class="entry-detail">
+                <strong data-i18n="experience.item3.title">Westlake University</strong>
+                <p data-i18n="experience.item3.meta">Research Student · Yandong Wen, Zhen Liu</p>
+              </div>
+            </div>
+            <div class="entry-row">
+              <span class="entry-date" data-i18n="experience.item4.time">Jan &ndash; Dec 2024</span>
+              <div class="entry-detail">
+                <strong data-i18n="experience.item4.title">South China University of Technology</strong>
+                <p data-i18n="experience.item4.meta">Research Intern · Yue-Jiao Gong</p>
+              </div>
             </div>
           </div>
         </section>
 
-        <section id="experience" class="content-section reveal">
-          <div class="section-label">
-            <p class="eyebrow" data-i18n="experience.eyebrow">Experience</p>
-          </div>
-          <div class="section-body">
-            <div class="timeline">
-              <article class="timeline-entry">
-                <span class="timeline-date" data-i18n="experience.item1.time">Oct 2026 &ndash; Present</span>
-                <div class="timeline-content">
-                  <h3 data-i18n="experience.item1.title">Alibaba Group</h3>
-                  <p data-i18n="experience.item1.meta">Multimodal Algorithm Intern</p>
-                </div>
-              </article>
-              <article class="timeline-entry">
-                <span class="timeline-date" data-i18n="experience.item2.time">Jul &ndash; Aug 2026</span>
-                <div class="timeline-content">
-                  <h3 data-i18n="experience.item2.title">CUHK-Shenzhen</h3>
-                  <p data-i18n="experience.item2.meta">Research Assistant · Yandong Wen, Zhen Liu</p>
-                </div>
-              </article>
-              <article class="timeline-entry">
-                <span class="timeline-date" data-i18n="experience.item3.time">Apr 2025 &ndash; Jun 2026</span>
-                <div class="timeline-content">
-                  <h3 data-i18n="experience.item3.title">Westlake University</h3>
-                  <p data-i18n="experience.item3.meta">Research Student · Yandong Wen, Zhen Liu</p>
-                </div>
-              </article>
-              <article class="timeline-entry">
-                <span class="timeline-date" data-i18n="experience.item4.time">Jan &ndash; Dec 2024</span>
-                <div class="timeline-content">
-                  <h3 data-i18n="experience.item4.title">South China University of Technology</h3>
-                  <p data-i18n="experience.item4.meta">Research Intern · Yue-Jiao Gong</p>
-                </div>
-              </article>
+        <section id="contact" class="content-section">
+          <h2 class="section-title" data-i18n="contact.eyebrow">Contact</h2>
+          <div class="contact-list">
+            <div class="contact-row">
+              <span class="contact-label" data-i18n="contact.emailLabel">Email</span>
+              <a href="mailto:jiangzhou130@hotmail.com">jiangzhou130@hotmail.com</a>
             </div>
-          </div>
-        </section>
-
-        <section id="contact" class="content-section reveal">
-          <div class="section-label">
-            <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
-          </div>
-          <div class="section-body">
-            <div class="contact-grid">
-              <a href="mailto:jiangzhou130@hotmail.com">
-                <span>jiangzhou130@hotmail.com</span>
-                <span class="link-arrow" aria-hidden="true">↗</span>
-              </a>
-              <a href="tel:+8615062675639">
-                <span>+86 15062675639</span>
-                <span class="link-arrow" aria-hidden="true">↗</span>
-              </a>
-              <a href="./cv/index.html" target="_blank" rel="noreferrer">
-                <span data-i18n="contact.cv">Curriculum Vitae</span>
-                <span class="link-arrow" aria-hidden="true">↗</span>
-              </a>
-              <a href="https://ugvly.github.io/DrPO/" target="_blank" rel="noreferrer">
-                <span data-i18n="contact.drpo">DrPO Project Page</span>
-                <span class="link-arrow" aria-hidden="true">↗</span>
-              </a>
-              <a href="https://arxiv.org/abs/2606.02521" target="_blank" rel="noreferrer">
-                <span data-i18n="contact.latestPaper">DrPO (NeurIPS 2026)</span>
-                <span class="link-arrow" aria-hidden="true">↗</span>
-              </a>
-              <a href="https://www.cuhk.edu.cn/en" target="_blank" rel="noreferrer">
-                <span data-i18n="contact.cuhksz">CUHK-Shenzhen</span>
-                <span class="link-arrow" aria-hidden="true">↗</span>
-              </a>
+            <div class="contact-row">
+              <span class="contact-label" data-i18n="contact.phoneLabel">Phone</span>
+              <a href="tel:+8615062675639">+86 15062675639</a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label" data-i18n="contact.locationLabel">Location</span>
+              <span data-i18n="footer.location">Shenzhen, China</span>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label" data-i18n="contact.linksLabel">Links</span>
+              <span class="contact-inline-links">
+                <a href="./cv/index.html" target="_blank" rel="noreferrer" data-i18n="contact.cv">CV</a>
+                <span class="sep" aria-hidden="true">/</span>
+                <a href="https://ugvly.github.io/DrPO/" target="_blank" rel="noreferrer" data-i18n="contact.drpo">DrPO</a>
+                <span class="sep" aria-hidden="true">/</span>
+                <a href="https://www.cuhk.edu.cn/en" target="_blank" rel="noreferrer" data-i18n="contact.cuhksz">CUHK-Shenzhen</a>
+              </span>
             </div>
           </div>
         </section>
       </main>
 
-      <footer class="site-footer visitor-counter reveal" data-visitor-counter data-state="loading" aria-live="polite">
+      <footer class="site-footer visitor-counter" data-visitor-counter data-state="loading" aria-live="polite">
         <div class="footer-meta">
           <span class="footer-name" data-i18n="hero.name">Zhou Jiang</span>
-          <span class="footer-sep" aria-hidden="true">/</span>
-          <span class="footer-location" data-i18n="footer.location">Shenzhen</span>
-          <span class="footer-sep" aria-hidden="true">/</span>
+          <span class="sep" aria-hidden="true">/</span>
           <p class="visitor-counter-note" data-visitor-note data-i18n="visitors.noteLoading">...</p>
         </div>
         <div class="visitor-stats">

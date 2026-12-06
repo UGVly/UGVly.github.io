@@ -1,5 +1,4 @@
 const langToggle = document.querySelector(".lang-toggle");
-const reveals = document.querySelectorAll(".reveal");
 const langStorageKey = "personal-homepage-lang";
 const pageTitle = document.querySelector("title");
 const metaDescription = document.querySelector('meta[name="description"]');
@@ -25,19 +24,14 @@ const translations = {
     "nav.education": "Education",
     "nav.experience": "Experience",
     "nav.contact": "Contact",
-    "hero.eyebrow": "Ph.D. Student · CUHK-Shenzhen",
     "hero.name": "Zhou Jiang",
+    "hero.role": "Ph.D. Student in Computer Science, CUHK-Shenzhen",
     "hero.p1":
-      "First-year CS Ph.D. student at CUHK-Shenzhen, advised by Zhen Liu and Yandong Wen. Multimodal Algorithm Intern at Alibaba Group.",
+      "Advised by Zhen Liu and Yandong Wen. Currently a Multimodal Algorithm Intern at Alibaba Group.",
     "hero.p2":
-      "Working on image/video generative models (diffusion and few-/one-step distillation), preference alignment, and LLM post-training.",
-    "hero.primaryCta": "Publications",
-    "hero.secondaryCta": "CV",
-    "focus.title": "Interests",
-    "focus.item1": "Diffusion & few-/one-step models",
-    "focus.item2": "Preference alignment & control",
-    "focus.item3": "Post-training for LLMs",
-    "focus.item4": "Multimodal & representation learning",
+      "My research focuses on image/video generative models (diffusion and few-/one-step distillation), preference alignment, LLM post-training, and representation learning.",
+    "hero.cv": "CV",
+    "hero.drpo": "DrPO",
     "publications.eyebrow": "Publications",
     "publications.theme1": "Generative Models & Preference Alignment",
     "publications.theme2": "Post-training for LLMs",
@@ -64,11 +58,14 @@ const translations = {
     "experience.item4.title": "South China University of Technology",
     "experience.item4.meta": "Research Intern · Yue-Jiao Gong",
     "contact.eyebrow": "Contact",
-    "contact.cv": "Curriculum Vitae",
-    "contact.drpo": "DrPO Project Page",
-    "contact.latestPaper": "DrPO (NeurIPS 2026)",
+    "contact.emailLabel": "Email",
+    "contact.phoneLabel": "Phone",
+    "contact.locationLabel": "Location",
+    "contact.linksLabel": "Links",
+    "contact.cv": "CV",
+    "contact.drpo": "DrPO",
     "contact.cuhksz": "CUHK-Shenzhen",
-    "footer.location": "Shenzhen",
+    "footer.location": "Shenzhen, China",
     "visitors.title": "Live Visitor Count",
     "visitors.siteUv": "Visitors",
     "visitors.sitePv": "Site Views",
@@ -88,19 +85,12 @@ const translations = {
     "nav.education": "教育",
     "nav.experience": "经历",
     "nav.contact": "联系",
-    "hero.eyebrow": "博士生 · 香港中文大学（深圳）",
     "hero.name": "姜洲",
-    "hero.p1":
-      "香港中文大学（深圳）计算机科学博士生，导师为 Zhen Liu 与 Yandong Wen；现于阿里巴巴集团担任多模态算法实习生。",
-    "hero.p2":
-      "研究聚焦图像/视频生成模型（扩散与少步/单步蒸馏）、偏好对齐及大模型后训练。",
-    "hero.primaryCta": "论文",
-    "hero.secondaryCta": "简历",
-    "focus.title": "研究方向",
-    "focus.item1": "扩散模型与少步/单步蒸馏",
-    "focus.item2": "偏好对齐与推理控制",
-    "focus.item3": "大语言模型后训练",
-    "focus.item4": "多模态与表征学习",
+    "hero.role": "香港中文大学（深圳）计算机科学博士生",
+    "hero.p1": "导师为 Zhen Liu 与 Yandong Wen，现于阿里巴巴集团担任多模态算法实习生。",
+    "hero.p2": "研究聚焦图像/视频生成模型（扩散与少步/单步蒸馏）、偏好对齐、大模型后训练与表征学习。",
+    "hero.cv": "简历",
+    "hero.drpo": "DrPO 项目",
     "publications.eyebrow": "论文",
     "publications.theme1": "生成模型与偏好对齐",
     "publications.theme2": "大语言模型后训练",
@@ -127,11 +117,14 @@ const translations = {
     "experience.item4.title": "华南理工大学",
     "experience.item4.meta": "研究实习 · Yue-Jiao Gong",
     "contact.eyebrow": "联系",
-    "contact.cv": "个人简历",
-    "contact.drpo": "DrPO 项目主页",
-    "contact.latestPaper": "DrPO（NeurIPS 2026）",
+    "contact.emailLabel": "邮箱",
+    "contact.phoneLabel": "电话",
+    "contact.locationLabel": "地点",
+    "contact.linksLabel": "链接",
+    "contact.cv": "简历",
+    "contact.drpo": "DrPO",
     "contact.cuhksz": "香港中文大学（深圳）",
-    "footer.location": "深圳",
+    "footer.location": "中国 · 深圳",
     "visitors.title": "访客统计",
     "visitors.siteUv": "访客",
     "visitors.sitePv": "总访问",
@@ -298,34 +291,3 @@ if (langToggle) {
 }
 
 loadVisitorStats();
-
-function revealVisibleElements() {
-  const thresholdY = window.innerHeight * 0.96;
-  reveals.forEach((item) => {
-    if (item.classList.contains("visible")) {
-      return;
-    }
-    const rect = item.getBoundingClientRect();
-    if (rect.top <= thresholdY) {
-      item.classList.add("visible");
-      observer.unobserve(item);
-    }
-  });
-}
-
-const observer = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("visible");
-        observer.unobserve(entry.target);
-      }
-    });
-  },
-  { threshold: 0.05 }
-);
-
-reveals.forEach((item) => observer.observe(item));
-revealVisibleElements();
-window.addEventListener("scroll", revealVisibleElements, { passive: true });
-window.addEventListener("hashchange", () => requestAnimationFrame(revealVisibleElements));
