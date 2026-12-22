@@ -242,6 +242,11 @@ body.zh h1 {
   color: var(--text);
 }
 
+a.pub-title:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .pub-venue {
   flex-shrink: 0;
   font-size: 0.8rem;
