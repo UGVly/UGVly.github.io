@@ -460,3 +460,9 @@ a.pub-title:hover {
     gap: 2px;
   }
 }
+
+@media (max-width: 350px) {
+  .contact-inline-links {
+    column-gap: 3px;
+  }
+}
