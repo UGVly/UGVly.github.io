@@ -162,9 +162,20 @@ body.zh h1 {
   color: var(--subtle);
 }
 
+.intro-role span {
+  display: inline-block;
+  text-wrap: balance;
+}
+
+.intro-role:lang(en) span:last-child,
+.intro-role:lang(zh) span:first-child {
+  display: block;
+}
+
 .intro-bio {
   margin: 14px 0 0;
   max-width: 62ch;
+  text-wrap: balance;
   font-size: 0.95rem;
   line-height: 1.74;
   color: var(--muted);
@@ -441,11 +452,5 @@ a.pub-title:hover {
   .contact-row {
     grid-template-columns: 1fr;
     gap: 2px;
-  }
-}
-
-@media (max-width: 420px) {
-  body.zh .intro-role {
-    max-width: 10em;
   }
 }
