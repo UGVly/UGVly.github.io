@@ -34,7 +34,7 @@ const translations = {
     "hero.yandongWen": "Prof. Yandong Wen",
     "hero.internship": ". Currently a Multimodal Algorithm Intern at Alibaba Group.",
     "hero.undergraduate":
-      "I earned bachelor’s degrees in Computer Science and Finance from South China University of Technology. As an undergraduate, I also spent over a year as a visiting student at Westlake University, advised by ",
+      "I earned bachelor’s degrees in Computer Science and Finance from South China University of Technology. I also spent over a year as a visiting student at Westlake University, advised by ",
     "hero.period": ".",
     "hero.p2":
       "My research focuses on acceleration and post-training for generative models (Image/Video & LLM), as well as representation learning. I’ve recently become interested in agentic systems and recursive self-improvement (RSI).",
