@@ -36,7 +36,7 @@ const translations = {
     "hero.p2":
       "My research focuses on acceleration and post-training for generative models (Image/Video & LLM), as well as representation learning. I’ve recently become interested in agentic systems and recursive self-improvement (RSI).",
     "hero.invitation":
-      "I’d love to exchange ideas and collaborate on research. I’m also looking for new internship opportunities.",
+      "I’d love to exchange ideas and collaborate on research. I’m also looking for summer internship opportunities.",
     "hero.contact": "Contact me! Contact me! Contact me!",
     "hero.cv": "CV",
     "hero.wechat": "WeChat:",
@@ -104,7 +104,7 @@ const translations = {
     "hero.yandongWen": "温研东教授",
     "hero.internship": "。目前，我在阿里巴巴集团担任多模态算法实习生。",
     "hero.p2": "我主要研究图像和视频生成模型及大语言模型的加速与后训练，也关注表征学习。最近，我对智能体系统和递归自我改进（RSI）产生了兴趣。",
-    "hero.invitation": "欢迎学术交流与合作！我也在寻找新的实习机会。",
+    "hero.invitation": "欢迎学术交流与合作！我也在寻找暑期实习机会。",
     "hero.contact": "联系我！联系我！联系我！",
     "hero.cv": "简历",
     "hero.wechat": "微信：",
