@@ -127,7 +127,19 @@ body.zh .footer-name {
 
 /* Intro */
 .intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(136px, 22vw, 176px);
+  column-gap: clamp(24px, 4vw, 36px);
   padding: 52px 0 44px;
+}
+
+.intro-avatar {
+  grid-column: 2;
+  grid-row: 1 / 5;
+  align-self: start;
+  width: 100%;
+  height: auto;
+  border-radius: 8%;
 }
 
 h1 {
@@ -162,7 +174,13 @@ body.zh h1 {
   margin-top: 20px;
 }
 
+body.zh .intro-bio {
+  max-width: 28em;
+  text-wrap: pretty;
+}
+
 .intro-links {
+  grid-column: 1 / -1;
   margin-top: 22px;
   display: flex;
   align-items: center;
@@ -175,11 +193,6 @@ body.zh h1 {
   display: inline-flex;
   gap: 10px;
   white-space: nowrap;
-}
-
-.wechat-id {
-  -webkit-user-select: all;
-  user-select: all;
 }
 
 .intro-links a,
@@ -398,7 +411,17 @@ a.pub-title:hover {
   }
 
   .intro {
+    grid-template-columns: minmax(0, 1fr) clamp(76px, 22vw, 108px);
+    column-gap: 16px;
     padding: 36px 0 32px;
+  }
+
+  .intro-avatar {
+    grid-row: 1 / 3;
+  }
+
+  .intro-bio {
+    grid-column: 1 / -1;
   }
 
   .intro-contact {
@@ -418,5 +441,11 @@ a.pub-title:hover {
   .contact-row {
     grid-template-columns: 1fr;
     gap: 2px;
+  }
+}
+
+@media (max-width: 420px) {
+  body.zh .intro-role {
+    max-width: 10em;
   }
 }
