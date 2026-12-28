@@ -135,7 +135,7 @@ body.zh .footer-name {
 
 .intro-avatar {
   grid-column: 2;
-  grid-row: 1 / 5;
+  grid-row: 1 / 6;
   align-self: start;
   width: 100%;
   height: auto;
@@ -206,6 +206,11 @@ body.zh .intro-bio {
   white-space: nowrap;
 }
 
+.intro-bio a {
+  white-space: nowrap;
+}
+
+.intro-bio a,
 .intro-links a,
 .pub-links a,
 .contact-row a {
@@ -215,6 +220,7 @@ body.zh .intro-bio {
   text-underline-offset: 3px;
 }
 
+.intro-bio a:hover,
 .intro-links a:hover,
 .pub-links a:hover,
 .contact-row a:hover {
