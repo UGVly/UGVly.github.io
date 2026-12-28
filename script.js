@@ -33,6 +33,9 @@ const translations = {
     "hero.and": " and ",
     "hero.yandongWen": "Prof. Yandong Wen",
     "hero.internship": ". Currently a Multimodal Algorithm Intern at Alibaba Group.",
+    "hero.undergraduate":
+      "I earned two bachelor’s degrees from South China University of Technology, one in Computer Science and one in Finance. As an undergraduate, I also spent over a year as a visiting student at Westlake University, advised by ",
+    "hero.period": ".",
     "hero.p2":
       "My research focuses on acceleration and post-training for generative models (Image/Video & LLM), as well as representation learning. I’ve recently become interested in agentic systems and recursive self-improvement (RSI).",
     "hero.invitation":
@@ -104,6 +107,8 @@ const translations = {
     "hero.and": "和",
     "hero.yandongWen": "温研东教授",
     "hero.internship": "。目前，我在阿里巴巴集团担任多模态算法实习生。",
+    "hero.undergraduate": "此前，我在华南理工大学获得了计算机科学和金融学两个学士学位。本科期间，我还在西湖大学做了一年多的访问学生，师从",
+    "hero.period": "。",
     "hero.p2": "我主要研究图像和视频生成模型及大语言模型的加速与后训练，也关注表征学习。最近，我对智能体系统和递归自我改进（RSI）产生了兴趣。",
     "hero.invitation": "欢迎学术交流与合作！我也在寻找暑期实习机会。",
     "hero.contact": "联系我！联系我！联系我！",

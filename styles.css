@@ -135,7 +135,7 @@ body.zh .footer-name {
 
 .intro-avatar {
   grid-column: 2;
-  grid-row: 1 / 6;
+  grid-row: 1 / 7;
   align-self: start;
   width: 100%;
   height: auto;
