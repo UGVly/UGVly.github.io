@@ -171,6 +171,17 @@ body.zh h1 {
   font-size: 0.88rem;
 }
 
+.intro-contact {
+  display: inline-flex;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.wechat-id {
+  -webkit-user-select: all;
+  user-select: all;
+}
+
 .intro-links a,
 .pub-links a,
 .contact-row a {
@@ -388,6 +399,14 @@ a.pub-title:hover {
 
   .intro {
     padding: 36px 0 32px;
+  }
+
+  .intro-contact {
+    flex-basis: 100%;
+  }
+
+  .intro-contact .sep {
+    display: none;
   }
 
   .pub-head {

@@ -19,7 +19,7 @@ const translations = {
     htmlLang: "en",
     pageTitle: "Zhou Jiang",
     description:
-      "Zhou Jiang — CS Ph.D. student at CUHK-Shenzhen working on generative models, preference alignment, distillation, and LLM post-training.",
+      "Zhou Jiang — CS Ph.D. student at CUHK-Shenzhen studying acceleration and post-training for generative models (Image/Video & LLM), as well as representation learning.",
     "nav.publications": "Publications",
     "nav.education": "Education",
     "nav.experience": "Experience",
@@ -29,9 +29,9 @@ const translations = {
     "hero.p1":
       "Advised by Zhen Liu and Yandong Wen. Currently a Multimodal Algorithm Intern at Alibaba Group.",
     "hero.p2":
-      "My research focuses on image/video generative models (diffusion and few-/one-step distillation), preference alignment, LLM post-training, and representation learning.",
+      "My research focuses on acceleration and post-training for generative models (Image/Video & LLM), as well as representation learning.",
     "hero.cv": "CV",
-    "hero.drpo": "DrPO",
+    "hero.wechat": "WeChat:",
     "publications.eyebrow": "Publications",
     "publications.theme1": "Generative Models & Preference Alignment",
     "publications.theme2": "Post-training for LLMs",
@@ -81,7 +81,7 @@ const translations = {
     htmlLang: "zh-CN",
     pageTitle: "姜洲",
     description:
-      "姜洲 — 香港中文大学（深圳）计算机科学博士生，研究方向为生成模型、少步/单步蒸馏、偏好对齐与大模型后训练。",
+      "姜洲 — 香港中文大学（深圳）计算机科学博士生，研究图像和视频生成模型及大语言模型的加速与后训练，以及表征学习。",
     "nav.publications": "论文",
     "nav.education": "教育",
     "nav.experience": "经历",
@@ -89,9 +89,9 @@ const translations = {
     "hero.name": "姜洲",
     "hero.role": "香港中文大学（深圳）计算机科学博士生",
     "hero.p1": "导师为 Zhen Liu 与 Yandong Wen，现于阿里巴巴集团担任多模态算法实习生。",
-    "hero.p2": "研究聚焦图像/视频生成模型（扩散与少步/单步蒸馏）、偏好对齐、大模型后训练与表征学习。",
+    "hero.p2": "我主要研究图像和视频生成模型及大语言模型的加速与后训练，也关注表征学习。",
     "hero.cv": "简历",
-    "hero.drpo": "DrPO 项目",
+    "hero.wechat": "微信：",
     "publications.eyebrow": "论文",
     "publications.theme1": "生成模型与偏好对齐",
     "publications.theme2": "大语言模型后训练",
